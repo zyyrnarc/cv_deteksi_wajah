@@ -1,0 +1,18 @@
+path: C:/Users/ziyya/cv_deteksi_wajah/dataset/9 Facial Expressions you need
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 9
+
+names:
+  0: 'Angry'
+  1: 'Contempt'
+  2: 'Disgust'
+  3: 'Fear'
+  4: 'Happy'
+  5: 'Natural'
+  6: 'Sad'
+  7: 'Sleepy'
+  8: 'Surprised'
